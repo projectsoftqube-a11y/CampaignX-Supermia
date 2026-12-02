@@ -4,6 +4,7 @@ import {
   GoogleTagManager,
   GoogleTagManagerNoScript,
 } from "@/components/analytics/GoogleTagManager";
+import { SupermiaWidget } from "@/components/layout/SupermiaWidget";
 import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { siteConfig } from "@/config/site";
 import "./globals.css";
@@ -107,6 +108,7 @@ export default function RootLayout({
         <SmoothScroll>{children}</SmoothScroll>
 
         <GoogleTagManager />
+        <SupermiaWidget />
       </body>
     </html>
   );
